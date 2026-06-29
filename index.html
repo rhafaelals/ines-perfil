@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ines Martins — Perfil Completo | Movimento das Corajosas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --vinho:     #6B0F2B;
+  --vinho-mid: #8B1A3A;
+  --vinho-claro: #A83050;
+  --creme:     #F5EDE6;
+  --creme-mid: #E8D8CC;
+  --preto:     #0A0306;
+  --preto-mid: #140810;
+  --cinza-esc: #2A1020;
+  --cinza-mid: #6A4050;
+  --texto:     #C4A8B4;
+  --texto-claro: #E8D0D8;
+  --branco:    #FFF8F4;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--preto);
+  color: var(--texto);
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  font-size: 15px;
+  line-height: 1.85;
+  overflow-x: hidden;
+}
+
+/* ─── HEADER ─── */
+header {
+  position: relative;
+  background: var(--preto-mid);
+  padding: 80px 40px 72px;
+  text-align: center;
+  border-bottom: 1px solid #2A0F1A;
+  overflow: hidden;
+}
+header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 60% 80% at 50% 0%, rgba(107,15,43,0.22) 0%, transparent 70%);
+  pointer-events: none;
+}
+.header-eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--vinho-claro);
+  margin-bottom: 28px;
+}
+.header-nome {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(52px, 10vw, 88px);
+  font-weight: 300;
+  color: var(--branco);
+  line-height: 1.0;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+.header-titulo {
+  font-size: 11px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--cinza-mid);
+  margin-bottom: 36px;
+}
+.header-ornamento {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 36px;
+}
+.header-ornamento span {
+  display: block;
+  height: 1px;
+  width: 60px;
+  background: linear-gradient(to right, transparent, var(--vinho-mid));
+}
+.header-ornamento span:last-child {
+  background: linear-gradient(to left, transparent, var(--vinho-mid));
+}
+.header-ornamento i {
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--vinho-mid);
+}
+.header-desc {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  font-style: italic;
+  font-weight: 300;
+  color: var(--texto);
+  max-width: 560px;
+  margin: 0 auto 32px;
+  line-height: 1.75;
+}
+.header-stats {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  flex-wrap: wrap;
+}
+.stat {
+  padding: 16px 32px;
+  border-right: 1px solid #2A0F1A;
+  text-align: center;
+}
+.stat:last-child { border-right: none; }
+.stat-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  font-weight: 300;
+  color: var(--branco);
+  line-height: 1;
+  display: block;
+  margin-bottom: 4px;
+}
+.stat-label {
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--cinza-mid);
+}
+
+/* ─── NAV ─── */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(10,3,6,0.97);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #1E0A12;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+nav a {
+  display: block;
+  padding: 16px 20px;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--cinza-mid);
+  text-decoration: none;
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+nav a:hover { color: var(--creme); }
+
+/* ─── LAYOUT PRINCIPAL ─── */
+main { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+/* ─── SEÇÕES ─── */
+.secao {
+  padding: 72px 0;
+  border-bottom: 1px solid #1E0A12;
+}
+.secao:last-child { border-bottom: none; }
+
+.secao-eyebrow {
+  font-size: 9px;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--vinho-claro);
+  margin-bottom: 10px;
+}
+.secao-titulo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 300;
+  color: var(--branco);
+  line-height: 1.15;
+  margin-bottom: 36px;
+}
+.secao-titulo em {
+  font-style: italic;
+  color: var(--vinho-claro);
+}
+p.corpo {
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--texto);
+  margin-bottom: 20px;
+}
+p.corpo:last-child { margin-bottom: 0; }
+
+/* ─── CITAÇÃO ─── */
+.citacao {
+  margin: 36px 0;
+  padding: 0 0 0 28px;
+  border-left: 2px solid var(--vinho-mid);
+  position: relative;
+}
+.citacao::before {
+  content: '\201C';
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 80px;
+  color: var(--vinho-mid);
+  opacity: 0.3;
+  position: absolute;
+  top: -20px;
+  left: -8px;
+  line-height: 1;
+  pointer-events: none;
+}
+.citacao p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 300;
+  color: var(--texto-claro);
+  line-height: 1.75;
+}
+
+/* ─── PILARES ─── */
+.pilares {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 36px 0;
+  border: 1px solid #2A0F1A;
+}
+.pilar {
+  padding: 32px 20px;
+  text-align: center;
+  border-right: 1px solid #2A0F1A;
+}
+.pilar:last-child { border-right: none; }
+.pilar-romano {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 44px;
+  font-weight: 300;
+  color: var(--vinho-mid);
+  line-height: 1;
+  display: block;
+  margin-bottom: 10px;
+}
+.pilar-label {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--cinza-mid);
+}
+
+/* ─── TIMELINE ─── */
+.timeline { margin: 36px 0; }
+.tl-item {
+  display: grid;
+  grid-template-columns: 72px 1px 1fr;
+  gap: 0 24px;
+  margin-bottom: 0;
+}
+.tl-ano {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px;
+  font-style: italic;
+  color: var(--vinho-claro);
+  text-align: right;
+  padding-top: 2px;
+  padding-bottom: 32px;
+}
+.tl-linha {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.tl-dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--vinho-mid);
+  border: 1px solid var(--vinho-claro);
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+.tl-conector {
+  width: 1px;
+  flex: 1;
+  background: #2A0F1A;
+}
+.tl-item:last-child .tl-conector { display: none; }
+.tl-texto {
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--texto);
+  padding-bottom: 32px;
+}
+.tl-texto strong {
+  display: block;
+  color: var(--texto-claro);
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+/* ─── FILHOS ─── */
+.filhos { margin: 36px 0; }
+.filho {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 24px 0;
+  border-bottom: 1px solid #1E0A12;
+}
+.filho:first-child { border-top: 1px solid #1E0A12; }
+.filho-inicial {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--vinho-mid);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 16px;
+  color: var(--vinho-claro);
+  flex-shrink: 0;
+  background: rgba(107,15,43,0.12);
+}
+.filho-nome {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--texto-claro);
+  margin-bottom: 5px;
+  letter-spacing: 0.02em;
+}
+.filho-info {
+  font-size: 13px;
+  color: var(--cinza-mid);
+  line-height: 1.65;
+}
+
+/* ─── GRID PADRÕES ─── */
+.padroes-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 36px 0;
+  border: 1px solid #2A0F1A;
+}
+.padrao-card {
+  padding: 28px 24px;
+  border-right: 1px solid #2A0F1A;
+  border-bottom: 1px solid #2A0F1A;
+}
+.padrao-card:nth-child(even) { border-right: none; }
+.padrao-card:nth-last-child(-n+2) { border-bottom: none; }
+.padrao-nome {
+  font-size: 9px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--vinho-claro);
+  margin-bottom: 10px;
+}
+.padrao-desc {
+  font-size: 13px;
+  color: var(--texto);
+  line-height: 1.7;
+}
+
+/* ─── ROTINA CARDS ─── */
+.rotina-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  margin: 36px 0;
+  background: #2A0F1A;
+  border: 1px solid #2A0F1A;
+}
+.rotina-card {
+  background: var(--preto);
+  padding: 28px 24px;
+}
+.rotina-icone { font-size: 22px; margin-bottom: 12px; }
+.rotina-cat {
+  font-size: 9px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--vinho-claro);
+  margin-bottom: 8px;
+}
+.rotina-desc { font-size: 13px; color: var(--texto); line-height: 1.7; }
+
+/* ─── DESTAQUE BOX ─── */
+.destaque {
+  background: rgba(107,15,43,0.08);
+  border: 1px solid var(--vinho-mid);
+  padding: 32px 36px;
+  margin: 36px 0;
+}
+.destaque-label {
+  font-size: 9px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--vinho-claro);
+  margin-bottom: 14px;
+}
+.destaque p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 300;
+  color: var(--creme-mid);
+  line-height: 1.8;
+}
+
+/* ─── NOTA INTERNA ─── */
+.nota-interna {
+  text-align: center;
+  padding: 48px 24px;
+  border-top: 1px solid #1E0A12;
+  margin-top: 40px;
+}
+.nota-interna p {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #3A1A24;
+}
+
+/* ─── RESPONSIVO ─── */
+@media (max-width: 600px) {
+  header { padding: 60px 24px 52px; }
+  .header-stats { flex-direction: column; }
+  .stat { border-right: none; border-bottom: 1px solid #2A0F1A; }
+  .stat:last-child { border-bottom: none; }
+  .pilares { grid-template-columns: 1fr; }
+  .pilar { border-right: none; border-bottom: 1px solid #2A0F1A; }
+  .pilar:last-child { border-bottom: none; }
+  .padroes-grid { grid-template-columns: 1fr; }
+  .padrao-card { border-right: none; }
+  .padrao-card:nth-last-child(-n+2) { border-bottom: 1px solid #2A0F1A; }
+  .padrao-card:last-child { border-bottom: none; }
+  .rotina-grid { grid-template-columns: 1fr; }
+  nav a { padding: 13px 14px; font-size: 9px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <p class="header-eyebrow">Documento Interno &mdash; Equipe Antropo Assessoria</p>
+  <h1 class="header-nome">Ines Martins</h1>
+  <p class="header-titulo">Especialista em Saúde Emocional Feminina &nbsp;·&nbsp; Movimento das Corajosas</p>
+  <div class="header-ornamento">
+    <span></span><i></i><span></span>
+  </div>
+  <p class="header-desc">62 anos. Hipnoterapeuta. Mais de duas décadas transformando dor em método, e método em movimento.</p>
+  <div class="header-stats">
+    <div class="stat">
+      <span class="stat-num">26+</span>
+      <span class="stat-label">anos de consultório</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">5.000+</span>
+      <span class="stat-label">pessoas atendidas</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">30+</span>
+      <span class="stat-label">formações</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">43</span>
+      <span class="stat-label">anos de casamento</span>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <a href="#quem">Quem é</a>
+  <a href="#historia">História</a>
+  <a href="#casamento">Casamento</a>
+  <a href="#familia">Família</a>
+  <a href="#rotina">Rotina</a>
+  <a href="#formacao">Formação</a>
+  <a href="#padroes">Padrões</a>
+  <a href="#movimento">Movimento</a>
+</nav>
+
+<main>
+
+  <!-- QUEM É -->
+  <section class="secao" id="quem">
+    <p class="secao-eyebrow">Perfil</p>
+    <h2 class="secao-titulo">Quem é <em>a Ines</em></h2>
+    <p class="corpo">Ines Martins nasceu no Rio de Janeiro e há 39 anos mora em uma chácara no interior de São Paulo, onde criou seus filhos, construiu seu casamento e desenvolveu seu trabalho. Aos 62 anos, é hipnoterapeuta e especialista em saúde emocional feminina com mais de 30 formações, dois livros publicados e um protocolo próprio chamado Resgate Original.</p>
+    <p class="corpo">Seu trabalho não nasceu da teoria. Nasceu da própria história. Ela veio de uma infância marcada por rigidez, pobreza e ausência afetiva, se tratou, estudou, e transformou esse caminho de ressignificação em metodologia. É exatamente isso que torna sua voz autêntica e insubstituível.</p>
+    <div class="citacao">
+      <p>Eu venho de um lar muito desestruturado. Era um projeto fadado ao fracasso. Mas eu dei certo.</p>
+    </div>
+    <p class="corpo">Ela é reconhecida por nomear com precisão o que outras mulheres sentem mas não conseguem explicar. Não acolhe de forma genérica — tem método, leitura emocional e direção. É o que faz seu público dizer: meu Deus, isso sou eu.</p>
+    <p class="corpo">Hoje ela é a fundadora do Movimento das Corajosas, um ecossistema de conteúdo, comunidade e atendimento voltado para mulheres que querem reencontrar sua identidade original e se libertar de padrões emocionais que as aprisionam.</p>
+  </section>
+
+  <!-- HISTÓRIA -->
+  <section class="secao" id="historia">
+    <p class="secao-eyebrow">Raízes</p>
+    <h2 class="secao-titulo">A <em>história pessoal</em></h2>
+    <p class="corpo">Cresceu em São Caetano do Sul, no ABC paulista, filha de pais semianalfabetos e muito simples. O pai era trabalhador e honesto, mas com destempero emocional grave: perdia o controle com facilidade, batia nos filhos com violência e, em alguns momentos, agrediu fisicamente a mãe também. A mãe era muito ansiosa, sempre em estado de alerta e medo, possivelmente com transtorno de ansiedade.</p>
+    <div class="citacao">
+      <p>Cresci num ambiente de restrições, de medo e de destempero. Isso fez de mim uma pessoa muito traumatizada, muito fechada, muito tímida.</p>
+    </div>
+    <p class="corpo">Para sobreviver ao ambiente, a Ines foi a filha comportada. Aprendeu cedo que ser boazinha era a sua armadura. Com 9 anos já cozinhava para a família. Com 13 começou a trabalhar com carteira assinada numa fábrica de bijuterias. Aos 16, pegava dois ônibus para ir ao trabalho. Cresceu adulta antes da hora.</p>
+    <p class="corpo">No meio de tanta tensão, havia um porto seguro: a avó materna, Maria. Vinha de trem do interior do Rio uma vez por ano, ficava 15 ou 20 dias e transformava a casa em alegria. Trazia tecidos, doces, contava casos, ria muito. Era costureira e quituteira. Fazia bolo como ninguém.</p>
+    <div class="citacao">
+      <p>Quando eu falo de infância, eu sempre lembro da minha vó Maria. Que eu amei muito.</p>
+    </div>
+    <p class="corpo">Os pais viveram casados por 23 anos e se separaram. O pai voltou para o Rio, onde faleceu de câncer aos 57 anos. A mãe faleceu alguns anos depois, de infarto, aos 67. Os dois morreram jovens. A Ines tem cinco irmãos vivos, com quem mantém uma relação boa e saudável, cada um morando em uma cidade diferente.</p>
+    <p class="corpo">Há duas memórias que ela carrega com força especial. A primeira: o dia em que o pai bateu violentamente nos irmãos enquanto ela tinha uma amiga em casa. A amiga foi embora e nunca mais voltou. A Ines ficou paralisada, vendo tudo, sem conseguir fazer nada. A segunda: uma tarde em que a família ia comer feijoada e o pai fez um escândalo porque achou que a comida tinha esfriado. Esmurrou a mesa, recusou comer. Toda a família comeu em silêncio, com lágrimas escorrendo pelo rosto.</p>
+  </section>
+
+  <!-- CASAMENTO -->
+  <section class="secao" id="casamento">
+    <p class="secao-eyebrow">43 anos juntos</p>
+    <h2 class="secao-titulo">O casamento <em>com João</em></h2>
+    <p class="corpo">Ines conheceu João no cursinho pré-vestibular, em 1982. Ela tinha 18 anos e planejava fazer faculdade de matemática na USP. Ele tinha 20. O encontro foi quase acidental: ele foi se aproximar de outra pessoa e a Ines entrou na conversa. A conexão foi imediata. Começaram a namorar em junho daquele ano, terminaram, voltaram em agosto e casaram em maio do ano seguinte. Menos de um ano de conhecidos.</p>
+    <div class="citacao">
+      <p>A gente se apaixonou e, quando chegava no cursinho, corria um para o outro. Nosso plano era casar ou a gente fugia para casar.</p>
+    </div>
+    <p class="corpo">Na época, todos achavam que o casamento não ia durar porque se conheciam pouco. 43 anos depois, eles continuam andando de mão dada, fazendo academia juntos todos os dias, viajando e tomando vinho juntos.</p>
+    <p class="corpo">João foi o oposto do pai da Ines: leve, alegre, brincalhão, inteligente, responsável, mais paciente que ela. Ela diz que ele a salvou porque, ao conhecê-lo, descobriu que existia outro jeito de um homem ser. A família dele mora na Bahia desde quando ele era adolescente. Os pais dela já são falecidos. Sempre foram só os dois, o que os fez aprender tudo juntos.</p>
+    <div class="pilares">
+      <div class="pilar">
+        <span class="pilar-romano">I</span>
+        <span class="pilar-label">Cumplicidade</span>
+      </div>
+      <div class="pilar">
+        <span class="pilar-romano">II</span>
+        <span class="pilar-label">Parceria</span>
+      </div>
+      <div class="pilar">
+        <span class="pilar-romano">III</span>
+        <span class="pilar-label">Respeito</span>
+      </div>
+    </div>
+    <p class="corpo">João foi CLT a vida toda e só recentemente se tornou empresário. Ele a admira, a apoia, a empurra para frente. Ela a ele também. Nas palavras dela: se os casamentos fossem todos assim, nenhum casamento deveria terminar.</p>
+  </section>
+
+  <!-- FAMÍLIA -->
+  <section class="secao" id="familia">
+    <p class="secao-eyebrow">Maternidade</p>
+    <h2 class="secao-titulo">Filhos e <em>netos</em></h2>
+    <div class="filhos">
+      <div class="filho">
+        <div class="filho-inicial">M</div>
+        <div>
+          <p class="filho-nome">Mariana — 42 anos</p>
+          <p class="filho-info">Filha mais velha. Já é mãe e deu à Ines seu primeiro neto, o Benício, que nasceu no Chile quando ela morava lá. Voltou ao Brasil separada e hoje mora mais perto. A Ines conta que aprendeu muito assistindo à Mariana como mãe.</p>
+        </div>
+      </div>
+      <div class="filho">
+        <div class="filho-inicial">M</div>
+        <div>
+          <p class="filho-nome">Maísa — 39 anos</p>
+          <p class="filho-info">Filha do meio. Tem TDAH, diagnosticado só na vida adulta. A Ines não sabia quando ela era criança e hoje reconhece que lutou com ela desnecessariamente em muitas lições de casa. Também é mãe e tem um podcast próprio, do qual a Ines já participou como convidada.</p>
+        </div>
+      </div>
+      <div class="filho">
+        <div class="filho-inicial">JP</div>
+        <div>
+          <p class="filho-nome">João Paulo — 29 anos</p>
+          <p class="filho-info">O caçula, adotado dez anos após as filhas, quando o casal já tinha uma estrutura mais sólida. É piloto.</p>
+        </div>
+      </div>
+    </div>
+    <p class="corpo">Hoje a Ines tem quatro netos e é, nas próprias palavras dela, completamente coruja. Com os netos, ela é a versão mais madura, mais presente e mais leve de si mesma como figura matriarcal.</p>
+    <div class="citacao">
+      <p>Eu gostaria de ter sido mãe delas depois que eu as conheci como mães. Porque elas são mães muito diferentes do que eu fui para elas.</p>
+    </div>
+    <p class="corpo">Ela faz uma distinção honesta entre a mãe que foi e a que é hoje. Na época, se cobrava muito para manter tudo em ordem. Hoje reconhece que teria curtido mais, brincado mais. Mas se sente perdoada por eles. Percebe que eles entendem que ela mudou.</p>
+  </section>
+
+  <!-- ROTINA -->
+  <section class="secao" id="rotina">
+    <p class="secao-eyebrow">Cotidiano</p>
+    <h2 class="secao-titulo">Como é a <em>vida da Ines</em></h2>
+    <p class="corpo">A Ines é matutina e muito disciplinada com a própria rotina. Durante a semana, acorda entre 5h20 e 5h30, com tudo separado da noite anterior: roupa, tênis, luva de musculação.</p>
+    <div class="rotina-grid">
+      <div class="rotina-card">
+        <div class="rotina-icone">🌅</div>
+        <p class="rotina-cat">Treino</p>
+        <p class="rotina-desc">Academia todos os dias. Musculação segunda, quarta e quinta. Aeróbico (corrida na esteira) terça e sexta. O João vai junto quase sempre.</p>
+      </div>
+      <div class="rotina-card">
+        <div class="rotina-icone">🍞</div>
+        <p class="rotina-cat">Culinária</p>
+        <p class="rotina-desc">Cozinha como terapia. Fim de semana: pão caseiro, bolo para os netos, bolinho de chuva, massas. O João adora tudo que ela faz.</p>
+      </div>
+      <div class="rotina-card">
+        <div class="rotina-icone">📚</div>
+        <p class="rotina-cat">Leitura</p>
+        <p class="rotina-desc">Leitora voraz desde criança. 300 livros no escritório, Kindle sempre com livro novo. Lia Agatha Christie, Jorge Amado, Érico Veríssimo.</p>
+      </div>
+      <div class="rotina-card">
+        <div class="rotina-icone">🌿</div>
+        <p class="rotina-cat">Natureza</p>
+        <p class="rotina-desc">Mora em chácara. Ama praia — para ela é sentar numa cadeira e olhar o mar. Viaja com o João sempre que pode.</p>
+      </div>
+    </div>
+    <p class="corpo">Foi vegetariana por 12 anos. Voltou a comer carne quando se mudou para a chácara e a vida de churrascos entrou na rotina. Mantém alimentação saudável: legumes, verduras, proteínas. Prefere refeições de verdade a lanches.</p>
+  </section>
+
+  <!-- FORMAÇÃO -->
+  <section class="secao" id="formacao">
+    <p class="secao-eyebrow">Trajetória</p>
+    <h2 class="secao-titulo">Formação e <em>carreira</em></h2>
+    <p class="corpo">Fez técnico de contabilidade e faculdade de filosofia. Trabalhou desde os 13 anos. Por volta dos 30, iniciou o processo de cura pessoal e descobriu as terapias. O processo de se tratar e o processo de se formar andaram juntos — ela queria levar para o outro aquilo que havia recebido.</p>
+    <div class="timeline">
+      <div class="tl-item">
+        <span class="tl-ano">2000</span>
+        <div class="tl-linha"><div class="tl-dot"></div><div class="tl-conector"></div></div>
+        <p class="tl-texto"><strong>Formação como terapeuta</strong>Trabalhava com terapia holística: floral, Reiki.</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-ano">2004</span>
+        <div class="tl-linha"><div class="tl-dot"></div><div class="tl-conector"></div></div>
+        <p class="tl-texto"><strong>Primeiro treino em Hipnose Ericksoniana</strong>Com Stephen Palavra, americano do Instituto ACT. Apaixonou-se imediatamente pela abordagem.</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-ano">2004–08</span>
+        <div class="tl-linha"><div class="tl-dot"></div><div class="tl-conector"></div></div>
+        <p class="tl-texto"><strong>Formação completa em Hipnose Ericksoniana</strong>Básico, intermediário, avançado e múltiplos módulos adicionais com Stephen Palavra.</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-ano">2008–13</span>
+        <div class="tl-linha"><div class="tl-dot"></div><div class="tl-conector"></div></div>
+        <p class="tl-texto"><strong>Regressão de vidas com Roger Woolger</strong>Inglês, autor de "As Várias Vidas da Alma". Vinha ao Brasil semestralmente. Formação ao longo de 5 anos.</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-ano">2021–22</span>
+        <div class="tl-linha"><div class="tl-dot"></div><div class="tl-conector"></div></div>
+        <p class="tl-texto"><strong>Hipnoterapia clínica como carro-chefe</strong>Integrou ao trabalho após indicação de uma colega. Hoje usa como principal ferramenta em praticamente todos os atendimentos.</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-ano">Hoje</span>
+        <div class="tl-linha"><div class="tl-dot"></div></div>
+        <p class="tl-texto"><strong>Protocolo Resgate Original</strong>Mais de 30 formações acumuladas, dois livros publicados e um método próprio estruturado.</p>
+      </div>
+    </div>
+    <div class="citacao">
+      <p>Quando estou diante da minha cliente, eu nem nomeio mais o que eu faço. Uso a hipnoterapia praticamente em tudo — até no salão de cabeleireiro, se encontro alguém com fobia.</p>
+    </div>
+  </section>
+
+  <!-- PADRÕES -->
+  <section class="secao" id="padroes">
+    <p class="secao-eyebrow">Vivência própria</p>
+    <h2 class="secao-titulo">Os padrões que <em>ela viveu</em></h2>
+    <p class="corpo">A Ines reconhece com precisão os padrões de distorção que viveu na própria pele. Ela não fala como vítima, mas como quem atravessou o processo e saiu do outro lado. É exatamente isso que dá profundidade e credibilidade ao trabalho dela — ela conhece por dentro cada um dos padrões que ajuda outras mulheres a identificar.</p>
+    <div class="padroes-grid">
+      <div class="padrao-card">
+        <p class="padrao-nome">Inversão de papéis</p>
+        <p class="padrao-desc">Cuidou dos irmãos como se fosse mãe deles. Cozinhou para a família com 9 anos. Trabalhou com 13. Foi adulta antes da hora, aprendeu que cuidar dos outros era sua função principal.</p>
+      </div>
+      <div class="padrao-card">
+        <p class="padrao-nome">Abandono emocional</p>
+        <p class="padrao-desc">Pais presentes fisicamente, mas emocionalmente ausentes ou disfuncionais. Aprendeu a se virar sozinha desde muito cedo, sem espaço para vulnerabilidade.</p>
+      </div>
+      <div class="padrao-card">
+        <p class="padrao-nome">Distorção de merecimento</p>
+        <p class="padrao-desc">Cresceu na pobreza, pegando uniforme e material escolar em caixas de doação. Internalizou que não merecia mais do que aquilo — consciência que levou anos para ressignificar.</p>
+      </div>
+      <div class="padrao-card">
+        <p class="padrao-nome">Vínculos afetivos distorcidos</p>
+        <p class="padrao-desc">Normalizou tensão e medo como parte do ambiente familiar. No início do casamento, projetava o comportamento do pai no João mesmo quando ele não fazia nada errado.</p>
+      </div>
+    </div>
+    <div class="citacao">
+      <p>Eu falava que ele não mandava em mim. Ele dizia: mas eu não estou mandando em você. Só que eu tinha esse fantasma dentro de mim.</p>
+    </div>
+    <p class="corpo">Ela acredita ter um pouco de todos os padrões, com exceção clara apenas do luto não completado. E é exatamente essa experiência vivida que transforma seu trabalho em algo que as mulheres reconhecem como verdadeiro — não como teoria, mas como espelho.</p>
+  </section>
+
+  <!-- MOVIMENTO -->
+  <section class="secao" id="movimento">
+    <p class="secao-eyebrow">O legado</p>
+    <h2 class="secao-titulo">O Movimento <em>das Corajosas</em></h2>
+    <p class="corpo">O Movimento das Corajosas surgiu de uma observação construída ao longo de anos de consultório: as mulheres, mesmo dentro de situações muito duras, continuavam em pé. Continuavam buscando, tentando, pedindo ajuda. A Ines começou a nomear isso como coragem.</p>
+    <div class="citacao">
+      <p>Nós mulheres já nascemos corajosas. A mulher é corajosa no parto, na adoção. Sempre que uma criança está abandonada, é uma mulher que aparece para resgatá-la.</p>
+    </div>
+    <p class="corpo">O movimento é a concretização de uma visão maior: não apenas atender mulheres, mas criar um ecossistema onde elas se reconheçam, se fortaleçam juntas e reencontrem o lugar delas no mundo. Ela sonha com rodas de conversa presenciais e encontros físicos — ainda não concretizou, mas é um projeto que vive nela com muita força.</p>
+    <div class="destaque">
+      <p class="destaque-label">A lógica do movimento</p>
+      <p>Coragem não é ausência de medo. É se escolher, se priorizar, buscar ajuda, olhar para a própria dor e parar de fugir de si mesma.</p>
+    </div>
+    <p class="corpo">Em 26 anos de consultório e mais de 5.000 pessoas atendidas, a Ines carrega muitas histórias. Já atendeu mulheres com ideação suicida que estão bem hoje. Mulheres que saíram de relacionamentos abusivos. Mães com questões com os filhos. Cada transformação é o que ela chama de combustível — ver uma mulher crescendo, se lembrando de quem ela é, sendo corajosa.</p>
+    <div class="citacao">
+      <p>Ines, você nasceu para brilhar. Não desiste, continua. Busca se conhecer, se tratar, resolver esses traumas. Isso vai trazer ótimos frutos. E na verdade, toda mulher nasceu para brilhar.</p>
+    </div>
+  </section>
+
+  <footer class="nota-interna">
+    <p>Documento interno &mdash; uso exclusivo da equipe Antropo Assessoria &mdash; Movimento das Corajosas</p>
+  </footer>
+
+</main>
+
+</body>
+</html>
